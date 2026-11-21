@@ -71,7 +71,7 @@ const SETTINGS = {
     {
       id: "cignetti-field",
       name: "Curt Cignetti (Title Night)",
-      caption: "On the field after the national title",
+      caption: "Title winner",
       group: "Football",
       image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/2026-0119_NCG_postgame_Curt_Cignetti_on_field.jpg/960px-2026-0119_NCG_postgame_Curt_Cignetti_on_field.jpg",
       face: { x: 0.52, y: 0.33, rx: 0.125, ry: 0.175 },
